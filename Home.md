@@ -1,3 +1,5 @@
+_[Interim Report Submission: Sections 1 to 5. Final Report Submission: Sections 6 to 8.]_
+
 # 1.	System Architecture Overview
 
 _[This section will give an overview of how the system works from a high-level point of view. This should include a high-level architecture diagram, brief introduction of the product used and their functions.]_
